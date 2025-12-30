@@ -46,7 +46,7 @@ function QueueDisplay({ queue, onUpdateStatus, onRemove }) {
                     className="complete-btn"
                     onClick={() => onUpdateStatus(customer.id, "completed")}
                   >
-                    Serve
+                    Completed
                   </span>
                 )}
                 <button
